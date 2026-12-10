@@ -849,7 +849,7 @@ Sentiment and burnout indicators are analytical signals only. They should not be
 
 **Developer:** Hasini Marella
 
-**GitHub:** YOUR GITHUB PROFILE URL
+**GitHub:** https://github.com/hasinimarella/miniproject.git
 
 ---
 
