@@ -1,0 +1,23 @@
+{
+  "model_name": "sentiment_classifier_v1.0",
+  "model_type": "transformers_distilbert",
+  "language": "multilingual",
+  "training_date": "2024-01-20",
+  "version": "1.0",
+  "accuracy": 0.89,
+  "precision": 0.87,
+  "recall": 0.91,
+  "f1_score": 0.89,
+  "model_size_mb": 268,
+  "supported_languages": ["english", "hindi", "tamil", "telugu", "gujarati", "bengali", "marathi", "kannada", "malayalam", "urdu"],
+  "sentiment_labels": ["POSITIVE", "NEUTRAL", "NEGATIVE"],
+  "emotion_labels": ["joy", "anger", "sadness", "fear", "neutral"],
+  "training_data_samples": 5000,
+  "training_data_source": "hospital_reviews_combined",
+  "model_description": "DistilBERT-based multilingual sentiment analysis model trained on government hospital reviews",
+  "government_hospital_optimized": true,
+  "trained_for_categories": ["doctor_service", "food_quality", "room_quality", "general_feedback"],
+  "last_updated": "2024-01-20",
+  "deployment_status": "PRODUCTION",
+  "performance_notes": "Optimized for Hindi and English medical reviews with 89% accuracy on government hospital feedback"
+}

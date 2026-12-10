@@ -1,0 +1,16 @@
+flask==2.3.3
+flask-cors==4.0.0
+python-dotenv==1.0.0
+textblob==0.17.1
+vaderSentiment==3.3.2
+googletrans==4.0.0rc1
+nltk==3.8.1
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.4.2
+qrcode==7.4.2
+pillow==10.0.0
+requests==2.31.0
+mysql-connector-python==8.1.0
+plotly==5.16.1
+sqlalchemy==2.0.20

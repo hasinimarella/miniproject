@@ -1,0 +1,511 @@
+{
+  "n_examples": 300,
+  "metrics": {
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        111,
+        0
+      ],
+      [
+        0,
+        81,
+        0
+      ],
+      [
+        0,
+        0,
+        108
+      ]
+    ],
+    "per_class": {
+      "negative": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 111
+      },
+      "neutral": {
+        "precision": 0.421875,
+        "recall": 1.0,
+        "f1": 0.5934065934065934,
+        "support": 81
+      },
+      "positive": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 108
+      }
+    },
+    "accuracy": 0.63,
+    "macro_f1": 0.5311355311355311
+  },
+  "sample_failures": [
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "4d0879de-35e3-4e2c-a536-76b28da80062",
+        "user_type": "doctor",
+        "original_text": "அனுபவம் மோசமாக இருந்தது மற்றும் மேம்படுத்த வேண்டும்.",
+        "lang": "ta",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "treatment_quality",
+        "aspects_gold": "treatment_quality",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "6087",
+        "department": "Gynecology",
+        "timestamp": "2025-12-01T07:59:33.324534",
+        "source_channel": "website",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "ee5fac01-c0a7-43d9-9373-a4f13a7a33e0",
+        "user_type": "patient",
+        "original_text": "अनुभव खराब था और सुधार की आवश्यकता है।",
+        "lang": "hi",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "waiting_time",
+        "aspects_gold": "waiting_time",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "3186",
+        "department": "General",
+        "timestamp": "2025-12-01T07:59:33.325911",
+        "source_channel": "mobile_app",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "b6ff2579-629a-48f2-bf22-cd8a8e46f103",
+        "user_type": "patient",
+        "original_text": "అనుభవం చెడు గా ఉంది మరియు మెరుగుపరచాలి.",
+        "lang": "te",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "waiting_time",
+        "aspects_gold": "waiting_time",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "2353",
+        "department": "Pediatrics",
+        "timestamp": "2025-12-01T07:59:33.326083",
+        "source_channel": "kiosk",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "6a33b585-2529-456d-a38f-9291a2286d31",
+        "user_type": "patient",
+        "original_text": "அனுபவம் மோசமாக இருந்தது மற்றும் மேம்படுத்த வேண்டும்.",
+        "lang": "ta",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "room_cleanliness",
+        "aspects_gold": "room_cleanliness",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "4123",
+        "department": "Gynecology",
+        "timestamp": "2025-12-01T07:59:33.326203",
+        "source_channel": "mobile_app",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "1355339c-e8f8-496e-8431-c53e1a98058f",
+        "user_type": "doctor",
+        "original_text": "The experience was bad and needs improvement.",
+        "lang": "en",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "billing_process",
+        "aspects_gold": "billing_process",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "8644",
+        "department": "Neurology",
+        "timestamp": "2025-12-01T07:59:33.326552",
+        "source_channel": "website",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "b893fa2a-4369-4295-868b-65eec6e531b9",
+        "user_type": "patient",
+        "original_text": "The experience was bad and needs improvement.",
+        "lang": "en",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "duty_hours",
+        "aspects_gold": "duty_hours",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "5238",
+        "department": "Neurology",
+        "timestamp": "2025-12-01T07:59:33.326617",
+        "source_channel": "kiosk",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "6b8b9a43-fe12-4865-847a-1c86ea01d46d",
+        "user_type": "patient",
+        "original_text": "अनुभव खराब था और सुधार की आवश्यकता है।",
+        "lang": "hi",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "waiting_time",
+        "aspects_gold": "waiting_time",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "6746",
+        "department": "Gynecology",
+        "timestamp": "2025-12-01T07:59:33.326632",
+        "source_channel": "website",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "271766f6-0548-4986-adf5-451f1911a583",
+        "user_type": "doctor",
+        "original_text": "अनुभव खराब था और सुधार की आवश्यकता है।",
+        "lang": "hi",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "doctor_behavior",
+        "aspects_gold": "doctor_behavior",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "4837",
+        "department": "General",
+        "timestamp": "2025-12-01T07:59:33.326656",
+        "source_channel": "website",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "84d8f3d7-232a-4597-b3bc-018849bbf35f",
+        "user_type": "doctor",
+        "original_text": "The experience was bad and needs improvement.",
+        "lang": "en",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "room_cleanliness",
+        "aspects_gold": "room_cleanliness",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "9113",
+        "department": "Cardiology",
+        "timestamp": "2025-12-01T07:59:33.326711",
+        "source_channel": "kiosk",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "1748b194-2775-4f66-8de8-7474d694d1b6",
+        "user_type": "doctor",
+        "original_text": "अनुभव खराब था और सुधार की आवश्यकता है।",
+        "lang": "hi",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "billing_process",
+        "aspects_gold": "billing_process",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "5034",
+        "department": "Cardiology",
+        "timestamp": "2025-12-01T07:59:33.326729",
+        "source_channel": "mobile_app",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "5cd3c36e-4206-4966-9e84-2d63e11a988f",
+        "user_type": "patient",
+        "original_text": "అనుభవం చెడు గా ఉంది మరియు మెరుగుపరచాలి.",
+        "lang": "te",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "doctor_behavior",
+        "aspects_gold": "doctor_behavior",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "4922",
+        "department": "Cardiology",
+        "timestamp": "2025-12-01T07:59:33.326755",
+        "source_channel": "mobile_app",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "9abaf148-a683-432f-8fd1-d6cd1bddd86d",
+        "user_type": "doctor",
+        "original_text": "अनुभव खराब था और सुधार की आवश्यकता है।",
+        "lang": "hi",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "nursing_staff",
+        "aspects_gold": "nursing_staff",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "2497",
+        "department": "Neurology",
+        "timestamp": "2025-12-01T07:59:33.326800",
+        "source_channel": "mobile_app",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "11cac7cc-168a-4761-8df7-82eac6496334",
+        "user_type": "doctor",
+        "original_text": "अनुभव खराब था और सुधार की आवश्यकता है।",
+        "lang": "hi",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "waiting_time",
+        "aspects_gold": "waiting_time",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "6202",
+        "department": "Gynecology",
+        "timestamp": "2025-12-01T07:59:33.326813",
+        "source_channel": "website",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "dab324e8-11d3-4b9c-bf70-600a237434a6",
+        "user_type": "patient",
+        "original_text": "అనుభవం చెడు గా ఉంది మరియు మెరుగుపరచాలి.",
+        "lang": "te",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "room_cleanliness",
+        "aspects_gold": "room_cleanliness",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "6311",
+        "department": "Neurology",
+        "timestamp": "2025-12-01T07:59:33.326840",
+        "source_channel": "website",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "4d2ad030-5d19-4dbe-b7b9-d22c852fb9d0",
+        "user_type": "patient",
+        "original_text": "अनुभव खराब था और सुधार की आवश्यकता है।",
+        "lang": "hi",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "treatment_quality",
+        "aspects_gold": "treatment_quality",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "6060",
+        "department": "Cardiology",
+        "timestamp": "2025-12-01T07:59:33.326873",
+        "source_channel": "mobile_app",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "d890b380-908f-4c52-a431-565138570239",
+        "user_type": "patient",
+        "original_text": "The experience was bad and needs improvement.",
+        "lang": "en",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "treatment_quality",
+        "aspects_gold": "treatment_quality",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "3974",
+        "department": "Gynecology",
+        "timestamp": "2025-12-01T07:59:33.326908",
+        "source_channel": "kiosk",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "d3af5c81-03e0-47e9-b56f-c13ca689921b",
+        "user_type": "patient",
+        "original_text": "అనుభవం చెడు గా ఉంది మరియు మెరుగుపరచాలి.",
+        "lang": "te",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "nursing_staff",
+        "aspects_gold": "nursing_staff",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "2367",
+        "department": "Neurology",
+        "timestamp": "2025-12-01T07:59:33.326924",
+        "source_channel": "website",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "8e086abe-24f8-4c3e-9116-1a2f62cc77ed",
+        "user_type": "patient",
+        "original_text": "The experience was bad and needs improvement.",
+        "lang": "en",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "food_quality",
+        "aspects_gold": "food_quality",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "5952",
+        "department": "Gynecology",
+        "timestamp": "2025-12-01T07:59:33.327162",
+        "source_channel": "kiosk",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "c451f7ec-e9ab-41b0-8474-026b3f34acc3",
+        "user_type": "doctor",
+        "original_text": "அனுபவம் மோசமாக இருந்தது மற்றும் மேம்படுத்த வேண்டும்.",
+        "lang": "ta",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "treatment_quality",
+        "aspects_gold": "treatment_quality",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "9792",
+        "department": "Pediatrics",
+        "timestamp": "2025-12-01T07:59:33.327212",
+        "source_channel": "mobile_app",
+        "notes": ""
+      }
+    },
+    {
+      "text": "The experience was bad and needs improvement.",
+      "true": "negative",
+      "pred": "neutral",
+      "raw": {
+        "id": "72f53677-9c00-4a1a-9344-2580d7a9ac03",
+        "user_type": "doctor",
+        "original_text": "अनुभव खराब था और सुधार की आवश्यकता है।",
+        "lang": "hi",
+        "translated_text": "The experience was bad and needs improvement.",
+        "sentiment_auto": "negative",
+        "sentiment_gold": "negative",
+        "aspects_auto": "treatment_quality",
+        "aspects_gold": "treatment_quality",
+        "urgency_auto": "high",
+        "urgency_gold": "high",
+        "doctor_id": "1303",
+        "department": "Orthopedics",
+        "timestamp": "2025-12-01T07:59:33.327227",
+        "source_channel": "kiosk",
+        "notes": ""
+      }
+    }
+  ]
+}
